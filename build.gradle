@@ -27,7 +27,7 @@ jar {
 publishing {
     publications {
         mavenJava(MavenPublication) {
-            artifactId = "usbr-forecast-report"
+            artifactId = "usbr-comparison-report"
             from components.java
         }
     }
