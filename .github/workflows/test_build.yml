@@ -1,5 +1,8 @@
 name: Test Build with Gradle
 
+permissions:
+  contents: read
+  packages: read
 
 on:
   push:
